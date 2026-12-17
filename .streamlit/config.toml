@@ -1,0 +1,8 @@
+# Повышенный 4: тема оформления
+[theme]
+base = "light"
+primaryColor = "#2E7D6B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF5F3"
+textColor = "#1F2A2E"
+font = "sans serif"
